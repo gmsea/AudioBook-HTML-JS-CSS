@@ -1,0 +1,20 @@
+  /* <!-- CSS Externo */
+  
+  /* TAG */
+  h1 {
+      font-size: 64px;
+  }
+
+  h2 {
+      color: blue;
+  }
+
+  /* ID */
+  #titulo {
+      background-color: bisque;
+  }
+
+  /* Classe */
+  .titulo {
+      font-size: 62px;
+  }
